@@ -1,4 +1,4 @@
 # emerald-harbor
 
-Development progress: step 4 of 8.
+Development progress: step 5 of 8.
 Language: rust.
